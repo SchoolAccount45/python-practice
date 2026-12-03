@@ -13,6 +13,23 @@ root.attributes("-topmost", True)            # keep it in front
 # --- End of setup code ---
 
 # --- Enter your code here ---
+franklin = turtle.Turtle()
+franklin.shape("turtle")
+print(franklin.shape())
+print(franklin.pencolor)
+franklin.speed()
+
+for i in range (4):
+    franklin.forward(200)
+    franklin.left(90) #amount in degrees
+    
+franklin.penup()
+franklin.goto(0, 0)
+
+franklin.pendown()
+franklin.forward(200)
+franklin.right(90)
+franklin.forward(200)
 
 
 
